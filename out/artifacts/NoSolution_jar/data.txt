@@ -1,0 +1,6 @@
+highScore 0
+highestLevel 0
+highestStreak 0
+loses 0
+wins 0
+winPercent 0
