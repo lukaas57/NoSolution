@@ -235,7 +235,7 @@ public class GamePanel extends JPanel implements MouseListener {
         win = true;
 //        dm.addWin();
 
-        score += 5 + level * streak; //zatial takto
+        score += 5 + level * streak;
 
         if (stepsCounter == bestSolution || stepsCounter == 0) {
             streak++;
